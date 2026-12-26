@@ -1,4 +1,4 @@
-# 💫 Hi 👋, I'm Subham Das
+# Hi 👋, I'm Subham Das
 
 
 Email Me 👉 ✉️ **sdasofficial247@gmail.com** For Collaboration/Project or Anything Else. 
