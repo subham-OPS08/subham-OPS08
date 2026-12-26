@@ -1,3 +1,7 @@
+# 💫 Hi 👋, I'm Subham Das
+**A passionate Cloud Engineer || DevOps Engineer || Kafka Admin from India**
+
+Email Me 👉 ✉️ **sdasofficial247@gmail.com** For Collaboration/Project or Anything Else. 
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/subhh_m) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/subham247) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sdasofficial247@gmail.com) 
@@ -9,10 +13,7 @@
 ![](https://streak-stats.demolab.com/?user=subham-OPS08&theme=radical&hide_border=true)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=subham-OPS08&theme=radical&hide_border=true&include_all_commits=true&count_private=false&layout=compact)
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=subham-OPS08&theme=radical&no-frame=false&no-bg=false&margin-w=4)
-
-### ✍️ Random Dev Quote
+### ✍️ Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=gruvbox)
 
 ### 🔝 Top Contributed Repo
@@ -21,4 +22,3 @@
 ---
 [![](https://komarev.com/ghpvc/?username=subham-OPS08&icon=0&color=9)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
